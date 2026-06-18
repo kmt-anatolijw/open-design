@@ -1,0 +1,33 @@
+{
+  "candidateId": "a6374420-b033-43a6-9d9a-9bf4af55bb47",
+  "projectId": "ds-kosmonaut-website-brand-design-system",
+  "runId": "5c0986e6-1388-4feb-83e3-7b853bf322a3",
+  "conversationId": "f842bc75-d6ff-40f4-8758-f41685113fed",
+  "provenance": {
+    "summary": "Detected from README.md, SKILL.md, ui_kits/app/README.md after a successful run.",
+    "detectedAt": 1781821514286
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "README.md",
+      "label": "README.md",
+      "size": 10528,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 6751,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "ui_kits/app/README.md",
+      "label": "ui_kits/app/README.md",
+      "size": 3515,
+      "copied": true
+    }
+  ]
+}
